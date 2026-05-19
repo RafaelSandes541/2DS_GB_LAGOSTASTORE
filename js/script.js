@@ -8,9 +8,4 @@ function verificarLogin(){
     } else {
         alert("Acesso Negado!")
     }
-
-    login = document.getElementById("login").value = '';
-    senha = document.getElementById("senha").value = '';
-
-
 }
