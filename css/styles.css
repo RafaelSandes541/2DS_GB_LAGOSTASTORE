@@ -19,3 +19,30 @@
 .pratos img:hover{
     transform: scale(1.1);
 }
+
+.pratos img{
+    width: 180px;
+    height: 190px;
+    border: radius 20px;
+}
+
+.titulo_prod{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family: calibri;
+    font-size: 12px;
+    font-weight: bold;
+    color:darkblue
+}
+
+.descricao_prod{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family: calibri;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    color:darkblue
+}
